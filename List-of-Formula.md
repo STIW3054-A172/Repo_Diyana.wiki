@@ -1,4 +1,4 @@
-.## `Formula for applied statistic`
+## `Formula for applied statistic`
 
 1. Find maximum number of words for each line
 ```java
